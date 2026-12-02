@@ -1,0 +1,17 @@
+# Local evidence may include recordings and device details.
+/evidence/
+/tmp/
+/build/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.wav
+*.pcm
+*.img
+*.img.gz
+*.rkllm
+*.rknn

@@ -1,0 +1,15 @@
+[
+  {"id": "report-reference", "reference": "请打开今天的睡眠报告。", "feature": "此前听验录音", "expected_reply": "report"},
+  {"id": "report-normal", "reference": "请打开今天的睡眠报告。", "feature": "正常语速", "expected_reply": "report"},
+  {"id": "report-soft-start", "reference": "请打开今天的睡眠报告。", "feature": "轻声起句", "expected_reply": "report"},
+  {"id": "date", "reference": "今天是十二月二日。", "feature": "日期", "expected_reply": "retry",
+    "reference_variants": ["今天是12月2日。", "今天是12月二日。", "今天是十二月2日。"]},
+  {"id": "time", "reference": "请查询七点三十分的记录。", "feature": "时刻", "expected_reply": "retry",
+    "reference_variants": ["请查询7点30分的记录。", "请查询七点30分的记录。", "请查询7点三十分的记录。", "请查询7:30的记录。"]},
+  {"id": "temperature-humidity", "reference": "温度二十六度，湿度百分之四十五。", "feature": "数值与百分比", "expected_reply": "retry",
+    "reference_variants": ["温度26度，湿度百分之四十五。", "温度二十六度，湿度45%。", "温度26度，湿度45%。",
+      "温度二十六度，湿度百分之45。", "温度26度，湿度百分之45。"]},
+  {"id": "mid-phrase-pause", "reference": "请显示昨天的记录。", "feature": "请显示之后停半秒", "expected_reply": "retry"},
+  {"id": "short-request", "reference": "请再播放一遍。", "feature": "一般短句", "expected_reply": "retry"},
+  {"id": "silence", "reference": "", "feature": "合成纯静音", "expected_reply": "retry"}
+]
